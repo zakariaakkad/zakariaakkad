@@ -9,6 +9,18 @@ I enjoy building practical technology, experimenting with hardware and software,
 ### [ESP32 OLED Temperature Monitor](https://github.com/zakariaakkad/esp32-oled-temp-monitor)
 Display real Windows CPU and GPU temperatures on an ESP32 with an I2C OLED using USB serial. Includes Arduino and MicroPython firmware, configuration examples and English/Dutch documentation. Community hardware testing is welcome.
 
+## Self-hosting projects and guides
+
+| Project | Description |
+| --- | --- |
+| [Beszel Dashboard Guide](https://github.com/zakariaakkad/beszel-dashboard-guide) | Multi-server monitoring, GPU and network metrics, Docker setup and a simulated dashboard preview. |
+| [Offline Wikipedia Guide](https://github.com/zakariaakkad/offline-wikipedia-guide) | English and Dutch offline Wikipedia with Kiwix, ZIM storage and Docker. |
+| [Local Translator Guide](https://github.com/zakariaakkad/local-translator-guide) | Local translation with LibreTranslate, a web UI and API examples. |
+
+These guides provide reproducible example configurations; they do not expose live private infrastructure or claim to contain the original custom application source.
+
+[![Illustrative Beszel dashboard — simulated data](https://raw.githubusercontent.com/zakariaakkad/beszel-dashboard-guide/main/dashboard-preview.svg)](https://github.com/zakariaakkad/beszel-dashboard-guide)
+
 ## Technical interests
 
 | Area | Technologies and topics |
