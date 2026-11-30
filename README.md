@@ -21,6 +21,33 @@ These guides provide reproducible example configurations; they do not expose liv
 
 [![Illustrative Beszel dashboard — simulated data](https://raw.githubusercontent.com/zakariaakkad/beszel-dashboard-guide/main/dashboard-preview.svg)](https://github.com/zakariaakkad/beszel-dashboard-guide)
 
+## Local AI
+
+### [Zakaria AI](https://github.com/zakariaakkad/zakaria-ai)
+A local-first Ollama chat interface with a Node.js proxy, dark UI, model selection and browser-local chat history. Public community edition adapted from an earlier version; runtime verification pending.
+
+## Project publication roadmap
+
+The following projects are planned for public release or expansion once their source, documentation and redistribution rights have been reviewed. This is a roadmap, not a list of already downloadable applications.
+
+| Project | Planned public deliverable |
+| --- | --- |
+| Assetto Corsa optimization | Reproducible performance presets, benchmark methodology and hardware notes |
+| Android TV / Google TV optimization | Reversible ADB debloating and tuning tools |
+| Wikipedia portal | Standalone interface and theme, without private ZIM archives |
+| iOS web app | Sanitized web application source |
+| Sonarr setup | Example media organization configuration and documentation |
+| Sunshine stream app | Streaming interface and setup instructions |
+| Vaultwarden HTTPS | Generic secure deployment documentation, without vault contents or credentials |
+| Local translator | Custom interface, building on the published guide |
+| Beszel dashboard | Custom dashboard source and anonymized example data |
+| ESP32-C6 Wi-Fi meter | Firmware, display layout and hardware instructions |
+| Controller app | Sanitized client source and documentation |
+| Utility tools | Individually documented reusable scripts |
+| Jellyfin | Public customization and generic setup guide, without media or account data |
+
+Personal server deployments, secrets, live monitoring data and private files are excluded.
+
 ## Technical interests
 
 | Area | Technologies and topics |
