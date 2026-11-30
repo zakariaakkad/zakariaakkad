@@ -13,18 +13,20 @@ Display real Windows CPU and GPU temperatures on an ESP32 with an I2C OLED using
 
 | Project | Description |
 | --- | --- |
-| [Beszel Dashboard Guide](https://github.com/zakariaakkad/beszel-dashboard-guide) | Multi-server monitoring, GPU and network metrics, Docker setup and a simulated dashboard preview. |
+| [Beszel Dashboard Guide](https://github.com/zakariaakkad/beszel-dashboard-guide) | Multi-server monitoring, GPU and network metrics, Docker setup, diagnostics and GPU monitoring. |
 | [Offline Wikipedia Guide](https://github.com/zakariaakkad/offline-wikipedia-guide) | English and Dutch offline Wikipedia with Kiwix, ZIM storage and Docker. |
 | [Local Translator Guide](https://github.com/zakariaakkad/local-translator-guide) | Local translation with LibreTranslate, a web UI and API examples. |
 
 These guides provide reproducible example configurations; they do not expose live private infrastructure or claim to contain the original custom application source.
 
-[![Illustrative Beszel dashboard — simulated data](https://raw.githubusercontent.com/zakariaakkad/beszel-dashboard-guide/main/dashboard-preview.svg)](https://github.com/zakariaakkad/beszel-dashboard-guide)
-
 ## Local AI
 
-### [Zakaria AI](https://github.com/zakariaakkad/zakaria-ai)
-A local-first Ollama chat interface with a Node.js proxy, dark UI, model selection and browser-local chat history. Public community edition adapted from an earlier version; runtime verification pending.
+### [TrueNAS AI](https://github.com/zakariaakkad/zakaria-ai)
+A local-first AI chat interface for TrueNAS with a Node.js proxy, dark UI, model selection and browser-local chat history. Public community edition adapted from an earlier version; runtime verification pending.
+
+## Screenshots and reproducibility
+
+Only original, privacy-reviewed captures will be displayed here. Public guides include step-by-step installation, validation and troubleshooting; no generated image is presented as a screenshot of the live infrastructure.
 
 ## Project publication roadmap
 
